@@ -1,23 +1,31 @@
 # Vladimir Baños
 
-Economics researcher · RA @ Universidad de Piura (UDEP) · Piura, Peru
-
-## Work in progress
-
-- **[peru-research-data](https://github.com/vladimir-banos/peru-research-data)** — Clean, documented Peruvian datasets (ENAHO, EEA-INEI, INDECOPI) for economic research and impact evaluation.
-- **[paper-reader](https://github.com/vladimir-banos/paper-reader)** — Python pipeline for summarizing academic papers into structured LaTeX notes using Google Gemini.
+Economics student and research assistant · Universidad de Piura (UDEP) · Piura, Peru
 
 ## Research interests
 
-- Industrial organization and competition policy
-- Development economics and public policy in Latin America
-- Applied microeconometrics and causal inference
+- Applied microeconomics and econometrics
+- Industrial organization
+- Game theory and contracts
+- Political economy and development economics
+
+## Research
+
+- **Who Inherits? Successor Loyalty, Removal Thresholds, and Presidential Accountability** — *Draft available upon request.*
+- **Bureaucratic Barriers and Firm-Level Market Power in Peruvian Manufacturing** — *Work in progress.*
+- **Grade Curves and Student Effort: An Experimental Design** — *In design phase.*
+
+## Code
+
+- **[peru-research-data](https://github.com/vladimir-banos/peru-research-data)** — Clean, documented Peruvian datasets (ENAHO, ENDES, EEA) for economic research.
+- **[paper-reader](https://github.com/vladimir-banos/paper-reader)** — Python tool that summarizes academic papers (PDF) into structured LaTeX notes using Google Gemini.
+- **[journal-reader](https://github.com/vladimir-banos/journal-reader)** — Automated pipeline to process economics journals.
 
 ## Tools
 
-Stata · R · Python · LaTeX
+Stata · Python · R · Matlab · LaTeX · Git
 
 ## Contact
 
-📧 hristo.banos@alum.udep.edu.pe  
+📧 vladimirbanoscalle@gmail.com  
 🌐 [vladimir-banos.github.io](https://vladimir-banos.github.io)
